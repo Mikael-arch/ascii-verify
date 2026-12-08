@@ -5,4 +5,4 @@ clean:
 	rm -vf mikael_matias_ascii_unicode
 
 run:
-	saida teste.txt
+	mikael_matias_ascii_unicode teste.txt
